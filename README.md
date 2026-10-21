@@ -40,6 +40,7 @@ Exciting to travel neighbor cities in Europe !
 - Slack
 - Notion
 
+<meta name="google-site-verification" content="wXdgP4aTSkfEHZGKT3ZoBk5eR6jngbji_MTv4Uebfu0" />
 
 Last Edited on: 26/04/2025<br>
 <!--
