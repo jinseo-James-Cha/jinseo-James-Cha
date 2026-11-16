@@ -17,7 +17,7 @@ Exciting to travel neighbor cities in Europe !
 1. Solve 1000 Leet Code problems, 1 question per day<br>
 2. Reading +12 books
 3. Experiencing new challenge as SE
-4. Traveling beutiful cities in Europe
+4. Traveling beautiful cities in Europe
 
 <!--
 ## 📚  That I know and focus on
