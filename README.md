@@ -1,4 +1,4 @@
-# 👋Hi, I'm Jinseo James Cha
+# 👋Hi, I'm Jinseo James Cha !
 I am a Software Engineer(Back-end)
 <br>I love learing new technologies and skills of software, Web, and Server infra.
 <br>Recently, I've been taking a deep dive into Data Structures & Algorithms, and System Designs.
